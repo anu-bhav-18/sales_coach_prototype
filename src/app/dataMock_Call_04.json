@@ -1,0 +1,141 @@
+{
+  "summary": "Rajdeep (Speaker1), a sales representative for Nicotex, visits Satya (Speaker2) at his store to check if he needs a stock refill for the week. Satya declines, noting he still has sufficient Nicotex inventory from last week's billing. Rajdeep then notices a new display stand for a competing brand, NicSure, near the billing machine and inquires about it. Satya explains that he started stocking it the previous week because the competitor's representative offered a good counter placement and a few regular customers had asked to try a new brand. Rajdeep acknowledges this and proposes bringing a new counter stand and promotional scheme for Nicotex on Friday once Satya's current stock clears out, to which Satya agrees.",
+  "segments": [
+    {
+      "speaker": "Speaker1",
+      "timestamp": "00:01",
+      "content": "Hey, hi Satya.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Happy"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "00:03",
+      "content": "Hi Rajdeep.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "00:04",
+      "content": "Yeah, how are you?",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "00:05",
+      "content": "Fine, and what about you?",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "00:07",
+      "content": "I'm doing good, thank you. Actually, I wanted to ask whether you need a Nicotex refill for this week?",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "00:14",
+      "content": "Not today yaar, I have already enough Nicotex stock inside from the last week bills, so I don't need now.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "00:23",
+      "content": "Okay, okay, no worries. Since you already have stock for the brand, we'll skip billing today. Also, I wanted to tell you that I see a brand new display stand of NicSure right next to your billing machine. Did you start selling that?",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "00:45",
+      "content": "Yeah, I started selling Nicotex, but I think Sure I was last week only. I started, I think, last week.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "00:55",
+      "content": "Okay, okay. No, I was just curious, like, why did you pick it up? Means, did the customer ask for a new brand, or did their guy give you that placement stand?",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "01:08",
+      "content": "No, not like that. Both actually. Their representative gave a nice counter placement.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "01:16",
+      "content": "Okay.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "01:17",
+      "content": "So, and plus that a couple of regular customers were asking for new brand to try, so for that only I stood the placement stand.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "01:26",
+      "content": "Okay, okay. That makes sense. Okay, whatever sits in front of the customer sells. Okay, okay, that is done. Then Friday, when your Nicotex clears out, I will bring our new counter stand and scheme too. Will that do, will that work?",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "01:48",
+      "content": "Haan, okay, if you are telling to bring in the Friday, okay, it's done. You can bring on Friday and we'll check out the things. Anything else?",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "01:57",
+      "content": "Okay. No, that's it from my side.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker2",
+      "timestamp": "02:00",
+      "content": "Okay then, thank you.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    },
+    {
+      "speaker": "Speaker1",
+      "timestamp": "02:01",
+      "content": "Yeah, thank you.",
+      "language": "English",
+      "translation": "",
+      "emotion": "Neutral"
+    }
+  ]
+}
